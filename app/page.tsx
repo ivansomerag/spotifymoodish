@@ -8,12 +8,12 @@ export default function WellnessDashboard() {
   // ── DATA — updated every 3 hours by Hela ──
   const date = "Wed Dec 16, 2026"
   const mood = { label: "TRANSITIONAL", emoji: "🌗", sub: "Rock emocional y alt pop chocando con trap latino y pop" }
-  const insight = "Tu escucha reciente salta de New Born de Muse y los en vivo de Twenty One Pilots a Dando Vueltas y Bad Blood. Es un vaivén entre rock intenso, confesiones íntimas como cosas malas de mí y ritmo latino para moverte."
+  const insight = "Tu escucha reciente salta de New Born de Muse y los en vivo de Twenty One Pilots a Dando Vueltas y Bad Blood. Es un vaivén entre rock intenso, confesiones íntimas como cosas malas de mí y ritmo latino para moverte, con un fondo de pop alternativo y letras muy personales."
 
   const tracks = [
     { n: 1, name: "New Born", artist: "Muse", url: "https://open.spotify.com/track/2VrJMuLt2m9HbifGrKWHqk", vibe: "ALT ROCK", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
     { n: 2, name: "Center Mass - Live in London", artist: "Twenty One Pilots", url: "https://open.spotify.com/track/23XWn3AfNTH0Gp10i2tBWG", vibe: "EMOTIONAL ROCK", nc: "#fbbf24", nBg: "rgba(245,158,11,0.15)", nBd: "rgba(245,158,11,0.4)", vc: "#fbbf24", vBg: "rgba(245,158,11,0.18)", vBd: "rgba(245,158,11,0.45)" },
-    { n: 3, name: "cosas malas de mí", artist: "Paloma Morphy", url: "https://open.spotify.com/track/1dNnMJZhKPnrYrS3Y3lJfT", vibe: "ALT POP", nc: "#fb7185", nBg: "rgba(251,113,133,0.15)", nBd: "rgba(251,113,133,0.35)", vc: "#fb7185", vBg: "rgba(251,113,133,0.18)", vBd: "rgba(251,113,133,0.4)" },
+    { n: 3, name: "cosas malas de mí", artist: "Paloma Morphy", url: "https://open.spotify.com/track/5PXB117Q95feuUPJVh1wZQ", vibe: "ALT POP", nc: "#fb7185", nBg: "rgba(251,113,133,0.15)", nBd: "rgba(251,113,133,0.35)", vc: "#fb7185", vBg: "rgba(251,113,133,0.18)", vBd: "rgba(251,113,133,0.4)" },
     { n: 4, name: "Dando Vueltas", artist: "Jota Rosa, paopao & Kris Floyd", url: "https://open.spotify.com/track/0kqiE1BwXxLhWYBqNfptaA", vibe: "TRAP LATINO", nc: "#c084fc", nBg: "rgba(192,132,252,0.15)", nBd: "rgba(192,132,252,0.4)", vc: "#c084fc", vBg: "rgba(192,132,252,0.18)", vBd: "rgba(192,132,252,0.45)" },
     { n: 5, name: "SLOWDEATH", artist: "Pendown", url: "https://open.spotify.com/track/5DZ0gWMT8LNXfJywyaueYm", vibe: "ALT ROCK", nc: "#00E5FF", nBg: "rgba(0,229,255,0.15)", nBd: "rgba(0,229,255,0.4)", vc: "#00E5FF", vBg: "rgba(0,229,255,0.18)", vBd: "rgba(0,229,255,0.45)" },
     { n: 6, name: "Bad Blood", artist: "Taylor Swift & Kendrick Lamar", url: "https://open.spotify.com/track/6xsEAm6w9oMQYYg3jkEkMT", vibe: "POP", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
