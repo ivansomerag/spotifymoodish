@@ -7,32 +7,32 @@ const HELA_URL = process.env.NEXT_PUBLIC_HELA_URL
 export default function WellnessDashboard() {
   // ── DATA — updated every 3 hours by Hela ──
   const date = "Thu Dec 17, 2026"
-  const mood = { label: "TRANSITIONAL", emoji: "🌗", sub: "Rock emocional en bucle con un respiro de house" }
-  const insight = "Tu sesión reciente es casi un maratón de Twenty One Pilots, de Formidable y Mulberry Street a Center Mass y RAWFEAR en vivo, con una emoción intensa y catártica. Weightless de Kbrol mete un contrapunto electrónico ligero, como si buscaras soltar la carga entre tanta introspección."
+  const mood = { label: "TRANSITIONAL", emoji: "🌗", sub: "Metal alternativo con un fondo de emo y pop triste" }
+  const insight = "Tu última sesión arrancó con una racha intensa de Calva Louise, de Tunnel Vision a Chains, y antes pasó por Goner, Delicate y Goodbye. Ese vaivén entre rock pesado y pop vulnerable habla de energía por soltar y de ganas de ternura al mismo tiempo."
 
   const tracks = [
-    { n: 1, name: "Formidable", artist: "Twenty One Pilots", url: "https://open.spotify.com/track/2jfyY5GIc7wsYVIrCnjblC", vibe: "MODERN ROCK", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
-    { n: 2, name: "Guns For Hands - Live in Mexico City", artist: "Twenty One Pilots", url: "https://open.spotify.com/track/35B0dni3a1vuFyX24KiNkB", vibe: "EMOTIONAL ROCK", nc: "#fbbf24", nBg: "rgba(245,158,11,0.15)", nBd: "rgba(245,158,11,0.4)", vc: "#fbbf24", vBg: "rgba(245,158,11,0.18)", vBd: "rgba(245,158,11,0.45)" },
-    { n: 3, name: "Center Mass", artist: "Twenty One Pilots", url: "https://open.spotify.com/track/2BHSRlGgJwzTPfYvAax28m", vibe: "POP ROCK", nc: "#fb7185", nBg: "rgba(251,113,133,0.15)", nBd: "rgba(251,113,133,0.35)", vc: "#fb7185", vBg: "rgba(251,113,133,0.18)", vBd: "rgba(251,113,133,0.4)" },
-    { n: 4, name: "Levitate", artist: "Twenty One Pilots", url: "https://open.spotify.com/track/2uBhGx3m5iJrtsql8Qk00j", vibe: "MODERN ROCK", nc: "#c084fc", nBg: "rgba(192,132,252,0.15)", nBd: "rgba(192,132,252,0.4)", vc: "#c084fc", vBg: "rgba(192,132,252,0.18)", vBd: "rgba(192,132,252,0.45)" },
-    { n: 5, name: "RAWFEAR - Live in London", artist: "Twenty One Pilots", url: "https://open.spotify.com/track/3lj0ECGEPEJhAOKKw87ci1", vibe: "EMOTIONAL LIVE", nc: "#00E5FF", nBg: "rgba(0,229,255,0.15)", nBd: "rgba(0,229,255,0.4)", vc: "#00E5FF", vBg: "rgba(0,229,255,0.18)", vBd: "rgba(0,229,255,0.45)" },
-    { n: 6, name: "Weightless", artist: "Kbrol", url: "https://open.spotify.com/track/6Q684QOqiFplrtZCosUaL7", vibe: "HOUSE", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
+    { n: 1, name: "Tunnel Vision", artist: "Calva Louise", url: "https://open.spotify.com/track/718I4enFiPR3KePBrfCCxN", vibe: "ALT METAL", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
+    { n: 2, name: "Chains", artist: "Calva Louise", url: "https://open.spotify.com/track/1qFi06ZrPaxGQm5NIqEIh7", vibe: "HARD ROCK", nc: "#fbbf24", nBg: "rgba(245,158,11,0.15)", nBd: "rgba(245,158,11,0.4)", vc: "#fbbf24", vBg: "rgba(245,158,11,0.18)", vBd: "rgba(245,158,11,0.45)" },
+    { n: 3, name: "Goner", artist: "Twenty One Pilots", url: "https://open.spotify.com/track/5P3yUXUC9rZPJPNmYGKEAz", vibe: "SAD EMO", nc: "#fb7185", nBg: "rgba(251,113,133,0.15)", nBd: "rgba(251,113,133,0.35)", vc: "#fb7185", vBg: "rgba(251,113,133,0.18)", vBd: "rgba(251,113,133,0.4)" },
+    { n: 4, name: "Here With Me", artist: "d4vd", url: "https://open.spotify.com/track/0dS2u2UFd88TIzDDaZDLvS", vibe: "SLOW AND SAD", nc: "#c084fc", nBg: "rgba(192,132,252,0.15)", nBd: "rgba(192,132,252,0.4)", vc: "#c084fc", vBg: "rgba(192,132,252,0.18)", vBd: "rgba(192,132,252,0.45)" },
+    { n: 5, name: "stupid song", artist: "Olivia Rodrigo", url: "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ", vibe: "ALT POP", nc: "#00E5FF", nBg: "rgba(0,229,255,0.15)", nBd: "rgba(0,229,255,0.4)", vc: "#00E5FF", vBg: "rgba(0,229,255,0.18)", vBd: "rgba(0,229,255,0.45)" },
+    { n: 6, name: "waxed & sealed", artist: "birdnote", url: "https://open.spotify.com/track/5cYSLRDc9jRWaPfxcR5LjJ", vibe: "JAZZ", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
   ]
 
   const meters = [
-    { label: "Energy",       value: 72, color: "#14F195", glow: "rgba(20,241,149,0.8)" },
-    { label: "Valence",      value: 38, color: "#c084fc", glow: "rgba(192,132,252,0.8)" },
-    { label: "Danceability", value: 55, color: "#00E5FF", glow: "rgba(0,229,255,0.8)" },
+    { label: "Energy",       value: 76, color: "#14F195", glow: "rgba(20,241,149,0.8)" },
+    { label: "Valence",      value: 30, color: "#c084fc", glow: "rgba(192,132,252,0.8)" },
+    { label: "Danceability", value: 42, color: "#00E5FF", glow: "rgba(0,229,255,0.8)" },
   ]
 
   const wellnessItems = [
-    { icon: "🏃", title: "Trote con Levitate", desc: "Sal 20 min a trotar suave con Levitate y Weightless de fondo para convertir la intensidad en movimiento.", time: "20 min" },
-    { icon: "🌬️", title: "Respiración en caja", desc: "Inhala 4, sostén 4, exhala 4, sostén 4. Haz 6 rondas para bajar el pulso después de Center Mass y RAWFEAR.", time: "5 min" },
-    { icon: "✍️", title: "Diario de catarsis", desc: "Escribe qué te dijo Formidable hoy y qué parte de Weightless te gustaría llevarte al resto del día.", time: "10 min" },
+    { icon: "🏃", title: "Cardio con descarga", desc: "Sal 25 min a correr o saltar la cuerda con Tunnel Vision y Chains para gastar esa energía pesada de forma sana.", time: "25 min" },
+    { icon: "🌬️", title: "Respiración 4-7-8", desc: "Inhala 4, sostén 7, exhala 8. Haz 5 rondas con waxed & sealed de fondo para bajar el ritmo después del metal.", time: "5 min" },
+    { icon: "✍️", title: "Diario de contrastes", desc: "Escribe qué parte de ti sonaba como Tunnel Vision hoy y cuál como Here With Me, y qué necesita cada una.", time: "10 min" },
   ]
 
-  const journalPrompt = "Entre Formidable, Center Mass y Weightless, ¿qué peso estás cargando hoy y qué pasaría si lo soltaras un rato?"
-  const quote = { text: "The only way out is through.", author: "Robert Frost" }
+  const journalPrompt = "Entre Tunnel Vision, Goner y Here With Me, ¿qué emoción estás gritando y cuál estás susurrando hoy?"
+  const quote = { text: "The wound is the place where the Light enters you.", author: "Rumi" }
   const playlistUrl = "https://open.spotify.com/playlist/294GQpveapLix5cOdGWOru"
   // ─────────────────────────────────────────────────────────────────────────
 
