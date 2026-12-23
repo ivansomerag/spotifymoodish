@@ -6,32 +6,32 @@ const HELA_URL = process.env.NEXT_PUBLIC_HELA_URL
 
 export default function WellnessDashboard() {
   // ── DATA — updated every 3 hours by Hela ──
-  const date = "Thu Dec 17, 2026"
-  const mood = { label: "TRANSITIONAL", emoji: "🌗", sub: "Metal alternativo con un fondo de emo y pop triste" }
-  const insight = "Tu última sesión arrancó con una racha intensa de Calva Louise, de Tunnel Vision a Chains, y antes pasó por Goner, Delicate y Goodbye. Ese vaivén entre rock pesado y pop vulnerable habla de energía por soltar y de ganas de ternura al mismo tiempo."
+  const date = "Wed Dec 23, 2026"
+  const mood = { label: "TRANSITIONAL", emoji: "🌗", sub: "Electrónica y rap introspectivo con rock en vivo y reggaetón" }
+  const insight = "Tu última sesión saltó de Flower In A Hurricane y Overthinker a Numb en vivo de Linkin Park, con Ren y Beéle en medio. Ese cruce entre house luminoso, rap vulnerable y rock catártico habla de ganas de moverte y de soltar algo al mismo tiempo."
 
   const tracks = [
-    { n: 1, name: "Tunnel Vision", artist: "Calva Louise", url: "https://open.spotify.com/track/718I4enFiPR3KePBrfCCxN", vibe: "ALT METAL", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
-    { n: 2, name: "Chains", artist: "Calva Louise", url: "https://open.spotify.com/track/1qFi06ZrPaxGQm5NIqEIh7", vibe: "HARD ROCK", nc: "#fbbf24", nBg: "rgba(245,158,11,0.15)", nBd: "rgba(245,158,11,0.4)", vc: "#fbbf24", vBg: "rgba(245,158,11,0.18)", vBd: "rgba(245,158,11,0.45)" },
-    { n: 3, name: "Goner", artist: "Twenty One Pilots", url: "https://open.spotify.com/track/5P3yUXUC9rZPJPNmYGKEAz", vibe: "SAD EMO", nc: "#fb7185", nBg: "rgba(251,113,133,0.15)", nBd: "rgba(251,113,133,0.35)", vc: "#fb7185", vBg: "rgba(251,113,133,0.18)", vBd: "rgba(251,113,133,0.4)" },
-    { n: 4, name: "Here With Me", artist: "d4vd", url: "https://open.spotify.com/track/0dS2u2UFd88TIzDDaZDLvS", vibe: "SLOW AND SAD", nc: "#c084fc", nBg: "rgba(192,132,252,0.15)", nBd: "rgba(192,132,252,0.4)", vc: "#c084fc", vBg: "rgba(192,132,252,0.18)", vBd: "rgba(192,132,252,0.45)" },
-    { n: 5, name: "stupid song", artist: "Olivia Rodrigo", url: "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ", vibe: "ALT POP", nc: "#00E5FF", nBg: "rgba(0,229,255,0.15)", nBd: "rgba(0,229,255,0.4)", vc: "#00E5FF", vBg: "rgba(0,229,255,0.18)", vBd: "rgba(0,229,255,0.45)" },
-    { n: 6, name: "waxed & sealed", artist: "birdnote", url: "https://open.spotify.com/track/5cYSLRDc9jRWaPfxcR5LjJ", vibe: "JAZZ", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
+    { n: 1, name: "Flower In A Hurricane", artist: "Justice, Tame Impala, SZA", url: "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd", vibe: "ELECTROPOP", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
+    { n: 2, name: "Numb (Live in São Paulo)", artist: "Linkin Park", url: "https://open.spotify.com/track/09zHgSxmOLR3SvP1339Vc3", vibe: "ALT METAL", nc: "#fbbf24", nBg: "rgba(245,158,11,0.15)", nBd: "rgba(245,158,11,0.4)", vc: "#fbbf24", vBg: "rgba(245,158,11,0.18)", vBd: "rgba(245,158,11,0.45)" },
+    { n: 3, name: "Falling Down Again", artist: "Ren", url: "https://open.spotify.com/track/0EkXvZDBhbcFCqFTfZYiRz", vibe: "SAD RAP", nc: "#fb7185", nBg: "rgba(251,113,133,0.15)", nBd: "rgba(251,113,133,0.35)", vc: "#fb7185", vBg: "rgba(251,113,133,0.18)", vBd: "rgba(251,113,133,0.4)" },
+    { n: 4, name: "Overthinker", artist: "CHVRCHES", url: "https://open.spotify.com/track/2b8BZIE6VefboEkZMrNhRX", vibe: "INDIE POP", nc: "#c084fc", nBg: "rgba(192,132,252,0.15)", nBd: "rgba(192,132,252,0.4)", vc: "#c084fc", vBg: "rgba(192,132,252,0.18)", vBd: "rgba(192,132,252,0.45)" },
+    { n: 5, name: "mi refe", artist: "Beéle, Ovy On The Drums", url: "https://open.spotify.com/track/4zhk2RS2EZODmBW6il55Qj", vibe: "REGGAETON", nc: "#00E5FF", nBg: "rgba(0,229,255,0.15)", nBd: "rgba(0,229,255,0.4)", vc: "#00E5FF", vBg: "rgba(0,229,255,0.18)", vBd: "rgba(0,229,255,0.45)" },
+    { n: 6, name: "Weightless", artist: "Kbrol", url: "https://open.spotify.com/track/6Q684QOqiFplrtZCosUaL7", vibe: "HOUSE", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
   ]
 
   const meters = [
-    { label: "Energy",       value: 76, color: "#14F195", glow: "rgba(20,241,149,0.8)" },
-    { label: "Valence",      value: 30, color: "#c084fc", glow: "rgba(192,132,252,0.8)" },
-    { label: "Danceability", value: 42, color: "#00E5FF", glow: "rgba(0,229,255,0.8)" },
+    { label: "Energy",       value: 74, color: "#14F195", glow: "rgba(20,241,149,0.8)" },
+    { label: "Valence",      value: 38, color: "#c084fc", glow: "rgba(192,132,252,0.8)" },
+    { label: "Danceability", value: 62, color: "#00E5FF", glow: "rgba(0,229,255,0.8)" },
   ]
 
   const wellnessItems = [
-    { icon: "🏃", title: "Cardio con descarga", desc: "Sal 25 min a correr o saltar la cuerda con Tunnel Vision y Chains para gastar esa energía pesada de forma sana.", time: "25 min" },
-    { icon: "🌬️", title: "Respiración 4-7-8", desc: "Inhala 4, sostén 7, exhala 8. Haz 5 rondas con waxed & sealed de fondo para bajar el ritmo después del metal.", time: "5 min" },
-    { icon: "✍️", title: "Diario de contrastes", desc: "Escribe qué parte de ti sonaba como Tunnel Vision hoy y cuál como Here With Me, y qué necesita cada una.", time: "10 min" },
+    { icon: "🏃", title: "Trote con ritmo house", desc: "Sal 25 min a trotar o bailar en casa con Weightless y Flower In A Hurricane para canalizar esa energía en movimiento.", time: "25 min" },
+    { icon: "🌬️", title: "Respiración 4-7-8", desc: "Inhala 4, sostén 7, exhala 8. Haz 5 rondas con Overthinker de fondo para bajarle volumen a la mente después del rock en vivo.", time: "5 min" },
+    { icon: "✍️", title: "Diario de contrastes", desc: "Escribe qué parte de ti sonaba como Numb y cuál como mi refe, y qué necesita cada una hoy.", time: "10 min" },
   ]
 
-  const journalPrompt = "Entre Tunnel Vision, Goner y Here With Me, ¿qué emoción estás gritando y cuál estás susurrando hoy?"
+  const journalPrompt = "Entre Falling Down Again, Overthinker y Weightless, ¿qué estás cargando y qué te gustaría soltar hoy?"
   const quote = { text: "The wound is the place where the Light enters you.", author: "Rumi" }
   const playlistUrl = "https://open.spotify.com/playlist/294GQpveapLix5cOdGWOru"
   // ─────────────────────────────────────────────────────────────────────────
