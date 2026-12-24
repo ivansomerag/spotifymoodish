@@ -6,32 +6,32 @@ const HELA_URL = process.env.NEXT_PUBLIC_HELA_URL
 
 export default function WellnessDashboard() {
   // ── DATA — updated every 3 hours by Hela ──
-  const date = "Wed Dec 23, 2026"
+  const date = "Thu Dec 24, 2026"
   const mood = { label: "TRANSITIONAL", emoji: "🌗", sub: "Electrónica luminosa, rap introspectivo y rock catártico" }
-  const insight = "Tu última sesión cruzó Flower In A Hurricane y Weightless con State Of The Arts, Roses y Numb en vivo de Linkin Park, con Suzuki como golpe latino en medio. Ese vaivén entre pista de baile, rap vulnerable y rock catártico habla de ganas de moverte y de soltar algo al mismo tiempo."
+  const insight = "Tu última sesión mezcló Overthinker y Roses de CHVRCHES con Falling Down Again de Ren, Waiting For the End en vivo de Linkin Park y el pulso de Weightless y Flower In A Hurricane, con Suzuki como golpe latino. Ese vaivén entre pista de baile, rap vulnerable y rock catártico habla de ganas de moverte y de soltar algo al mismo tiempo."
 
   const tracks = [
     { n: 1, name: "Flower In A Hurricane", artist: "Justice, Tame Impala, SZA", url: "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd", vibe: "ELECTROPOP", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
-    { n: 2, name: "Numb (Live in São Paulo)", artist: "Linkin Park", url: "https://open.spotify.com/track/09zHgSxmOLR3SvP1339Vc3", vibe: "ALT METAL", nc: "#fbbf24", nBg: "rgba(245,158,11,0.15)", nBd: "rgba(245,158,11,0.4)", vc: "#fbbf24", vBg: "rgba(245,158,11,0.18)", vBd: "rgba(245,158,11,0.45)" },
-    { n: 3, name: "State Of The Arts", artist: "Ren", url: "https://open.spotify.com/track/11Z7EpnvExvjEMHoywqP94", vibe: "SAD RAP", nc: "#fb7185", nBg: "rgba(251,113,133,0.15)", nBd: "rgba(251,113,133,0.35)", vc: "#fb7185", vBg: "rgba(251,113,133,0.18)", vBd: "rgba(251,113,133,0.4)" },
-    { n: 4, name: "Roses", artist: "CHVRCHES", url: "https://open.spotify.com/track/3cV0ssCRS5OUR6iRUHf56C", vibe: "INDIE POP", nc: "#c084fc", nBg: "rgba(192,132,252,0.15)", nBd: "rgba(192,132,252,0.4)", vc: "#c084fc", vBg: "rgba(192,132,252,0.18)", vBd: "rgba(192,132,252,0.45)" },
+    { n: 2, name: "Waiting For the End (Live in São Paulo)", artist: "Linkin Park", url: "https://open.spotify.com/track/5CHmzO7LiykrQVrmBgHepM", vibe: "ALT METAL", nc: "#fbbf24", nBg: "rgba(245,158,11,0.15)", nBd: "rgba(245,158,11,0.4)", vc: "#fbbf24", vBg: "rgba(245,158,11,0.18)", vBd: "rgba(245,158,11,0.45)" },
+    { n: 3, name: "Falling Down Again", artist: "Ren", url: "https://open.spotify.com/track/0EkXvZDBhbcFCqFTfZYiRz", vibe: "SAD RAP", nc: "#fb7185", nBg: "rgba(251,113,133,0.15)", nBd: "rgba(251,113,133,0.35)", vc: "#fb7185", vBg: "rgba(251,113,133,0.18)", vBd: "rgba(251,113,133,0.4)" },
+    { n: 4, name: "Overthinker", artist: "CHVRCHES", url: "https://open.spotify.com/track/2b8BZIE6VefboEkZMrNhRX", vibe: "INDIE POP", nc: "#c084fc", nBg: "rgba(192,132,252,0.15)", nBd: "rgba(192,132,252,0.4)", vc: "#c084fc", vBg: "rgba(192,132,252,0.18)", vBd: "rgba(192,132,252,0.45)" },
     { n: 5, name: "Suzuki", artist: "Fuerza Regida", url: "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT", vibe: "REGGAETON", nc: "#00E5FF", nBg: "rgba(0,229,255,0.15)", nBd: "rgba(0,229,255,0.4)", vc: "#00E5FF", vBg: "rgba(0,229,255,0.18)", vBd: "rgba(0,229,255,0.45)" },
     { n: 6, name: "Weightless", artist: "Kbrol", url: "https://open.spotify.com/track/6Q684QOqiFplrtZCosUaL7", vibe: "HOUSE", nc: "#14F195", nBg: "rgba(20,241,149,0.15)", nBd: "rgba(20,241,149,0.4)", vc: "#14F195", vBg: "rgba(20,241,149,0.18)", vBd: "rgba(20,241,149,0.45)" },
   ]
 
   const meters = [
-    { label: "Energy",       value: 74, color: "#14F195", glow: "rgba(20,241,149,0.8)" },
+    { label: "Energy",       value: 72, color: "#14F195", glow: "rgba(20,241,149,0.8)" },
     { label: "Valence",      value: 38, color: "#c084fc", glow: "rgba(192,132,252,0.8)" },
     { label: "Danceability", value: 62, color: "#00E5FF", glow: "rgba(0,229,255,0.8)" },
   ]
 
   const wellnessItems = [
     { icon: "🏃", title: "Trote con ritmo house", desc: "Sal 25 min a trotar o bailar en casa con Weightless y Flower In A Hurricane para canalizar esa energía en movimiento.", time: "25 min" },
-    { icon: "🌬️", title: "Respiración 4-7-8", desc: "Inhala 4, sostén 7, exhala 8. Haz 5 rondas con Roses de fondo para bajarle volumen a la mente después del rock en vivo.", time: "5 min" },
-    { icon: "✍️", title: "Diario de contrastes", desc: "Escribe qué parte de ti sonaba como Numb y cuál como Suzuki, y qué necesita cada una hoy.", time: "10 min" },
+    { icon: "🌬️", title: "Respiración 4-7-8", desc: "Inhala 4, sostén 7, exhala 8. Haz 5 rondas con Overthinker de fondo para bajarle volumen a la mente después del rock en vivo.", time: "5 min" },
+    { icon: "✍️", title: "Diario de contrastes", desc: "Escribe qué parte de ti sonaba como Waiting For the End y cuál como Suzuki, y qué necesita cada una hoy.", time: "10 min" },
   ]
 
-  const journalPrompt = "Entre State Of The Arts, Roses y Weightless, ¿qué estás cargando y qué te gustaría soltar hoy?"
+  const journalPrompt = "Entre Falling Down Again, Overthinker y Weightless, ¿qué estás cargando y qué te gustaría soltar hoy?"
   const quote = { text: "The wound is the place where the Light enters you.", author: "Rumi" }
   const playlistUrl = "https://open.spotify.com/playlist/294GQpveapLix5cOdGWOru"
   // ─────────────────────────────────────────────────────────────────────────
